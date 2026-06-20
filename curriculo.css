@@ -1,0 +1,74 @@
+* {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.telacheia {
+    margin-left: 20%;
+    margin-right: 20%;
+    display: flex;
+    justify-content: center;
+}
+
+.quadro-esquerdo {
+    width: 33%;
+    background-color: #0000CD;
+    color: white;
+}
+
+.titulo-esquerdo {
+    margin: 20px;
+    font-size: 20px;
+}
+
+.subtitulo1, .subtitulo2, .subtitulo3 {
+    background-color: #000080;
+    padding: 15px;
+    font-size: 17px;
+}
+
+.conteudo-id, .conteudo-contato {
+    padding: 15px;
+}
+
+.imagem {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.imagem img {
+    max-width: 60%;
+}
+
+.quadro-direito {
+    width: 67%;
+}
+
+.titulo-direito {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 40px;
+}
+
+.descricao, .conteudo-formacao, .conteudo-projetos, .conteudo-habilidades
+{
+    padding-inline: 15px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    text-align: justify;
+}
+
+.subtitulo-lattes {
+    text-align: end;
+    color: rgba(126, 126, 126, 0.76);
+    margin-bottom: 10px;
+}
+
+.formacao, .projetos, .habilidades {
+    font-size: 17px;
+    background-color: rgb(193, 200, 223);
+    padding: 10px;
+    line-height: 20px;
+}
